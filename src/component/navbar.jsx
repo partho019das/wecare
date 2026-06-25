@@ -32,7 +32,7 @@ const NavbarPage = () => {
                         </li>
                         <li>
                             <Link 
-                                href="/Appointment" 
+                                href="/appointment" 
                                 className='px-3 py-2 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition-all duration-200 block'
                             > 
                                 All Appointment 

@@ -2,7 +2,7 @@ import { getUserById } from '@/app/lib/data';
 import React from 'react';
 import Link from 'next/link';
 
-const DocterDetailPage = async ({ params }) => {
+const DoctorDetailPage = async ({ params }) => {
     const { docterdetails } = await params;
     const detail = await getUserById(docterdetails);
 
@@ -167,9 +167,9 @@ const DocterDetailPage = async ({ params }) => {
                                 </div>
                             </div>
 
-                            {/* Direct Interactive Request Button */}
+                            {/* Dynamic Booking Navigation Link */}
                             <Link 
-                                href={`/appointment/${detail._id || detail.id}`}
+                                href={`/booking/${detail._id || detail.id}`}
                                 className="relative z-10 inline-flex items-center justify-center bg-blue-600 hover:bg-blue-500 text-white font-black text-sm rounded-xl px-8 py-4 shadow-md shadow-blue-600/20 transition-all duration-300 transform active:scale-98"
                             >
                                 Book Instant Appointment
@@ -183,4 +183,4 @@ const DocterDetailPage = async ({ params }) => {
     );
 };
 
-export default DocterDetailPage;
+export default DoctorDetailPage;
